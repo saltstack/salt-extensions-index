@@ -3,7 +3,7 @@ Salt Extensions
 
 A catalog of public Salt extension repositories. Documentation is collected nightly from each repository's latest release. If a repository has no published GitHub release, its highest version tag is used. Repositories without tags are listed without imported documentation. The collected source files are rendered with this site's Sphinx configuration; extension-specific configuration code is not executed.
 
-Last generated: 2026-11-30 02:38 UTC
+Last generated: 2026-12-01 02:46 UTC
 
 .. raw:: html
 
@@ -326,6 +326,11 @@ Last generated: 2026-11-30 02:38 UTC
      - `v1.0.0 <https://github.com/salt-extensions/saltext-vcf/tree/v1.0.0>`_
      - 2026-06-07
      - :doc:`Browse docs <extensions/saltext-vcf/index>`
+   * - `saltext-vcf-ova <https://github.com/salt-extensions/saltext-vcf-ova>`_
+     - No description provided.
+     - `v0.12.0 <https://github.com/salt-extensions/saltext-vcf-ova/tree/v0.12.0>`_
+     - 2026-09-28
+     - :doc:`Browse docs <extensions/saltext-vcf-ova/README>`
    * - `saltext-vector <https://github.com/salt-extensions/saltext-vector>`_
      - No description provided.
      - No release tag
