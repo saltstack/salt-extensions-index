@@ -4,6 +4,18 @@ This project uses [Semantic Versioning](https://semver.org/) - MAJOR.MINOR.PATCH
 
 # Changelog
 
+## 2.1.0 (2026-12-03)
+
+
+### Changed
+
+- Changed `boto3_ec2.launch_template_present` to manage the template's data, not just its existence. When the default version (or `$Latest`, with `set_default=False`) differs from the given arguments, the state creates a new version from those arguments and makes it the default. Before, an existing template was never changed. With no data arguments, it still only checks that the template exists. Settings no longer given are left out of the new version; nested values AWS fills in itself aren't treated as drift. `UserData` is masked in the reported diff. A template created by another process between the state's check and its create call is now a failure that asks for a re-run, instead of "already present".
+
+
+### Added
+
+- Added launch template version management to `boto3_ec2`. `boto3_ec2.create_launch_template` no longer requires `image_id` and `instance_type`, so a template can leave the AMI to an EKS managed nodegroup's `amiType`. It also accepts `metadata_options`, `tag_specifications`, `launch_template_data` (any other `LaunchTemplateData` keys), `version_description` and `tags`. New functions: `boto3_ec2.create_launch_template_version`, `boto3_ec2.describe_launch_template_versions` and `boto3_ec2.modify_launch_template`. `boto3_ec2.launch_template_present` takes the same new arguments plus `set_default`. Creating a new version needs `ec2:CreateLaunchTemplateVersion`, reading versions needs `ec2:DescribeLaunchTemplateVersions`, and setting the default needs `ec2:ModifyLaunchTemplate`.
+
 ## 2.0.0 (2026-11-24)
 
 
