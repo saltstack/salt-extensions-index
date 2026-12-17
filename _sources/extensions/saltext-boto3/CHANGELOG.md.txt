@@ -4,6 +4,13 @@ This project uses [Semantic Versioning](https://semver.org/) - MAJOR.MINOR.PATCH
 
 # Changelog
 
+## 2.2.0 (2026-12-16)
+
+
+### Added
+
+- `boto3_asg.present`, `boto3_asg.create` and `boto3_asg.update` support launch templates (`launch_template: {name|id, version}`, mutually exclusive with `launch_config_name`) and `new_instances_protected_from_scale_in`; `boto3_asg.get_config` reports both. `launch_config_name`, `availability_zones`, `min_size` and `max_size` are now keyword-optional (`present` and `create` still require a launch source and the sizes), so subnet-based groups can omit availability zones without drifting on every run. Switching a group from a launch configuration to a launch template no longer deletes the old launch configuration.
+
 ## 2.1.0 (2026-12-03)
 
 
