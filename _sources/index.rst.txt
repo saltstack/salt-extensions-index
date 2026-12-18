@@ -3,7 +3,7 @@ Salt Extensions
 
 A catalog of public Salt extension repositories. Documentation is collected nightly from each repository's latest release. If a repository has no published GitHub release, its highest version tag is used. Repositories without tags are listed without imported documentation. The collected source files are rendered with this site's Sphinx configuration; extension-specific configuration code is not executed.
 
-Last generated: 2026-12-17 02:36 UTC
+Last generated: 2026-12-18 02:35 UTC
 
 .. raw:: html
 
@@ -206,6 +206,11 @@ Last generated: 2026-12-17 02:36 UTC
      - `v1.0.0 <https://github.com/salt-extensions/saltext-nix/tree/v1.0.0>`_
      - 2024-09-28
      - :doc:`Browse docs <extensions/saltext-nix/index>`
+   * - `saltext-noderings <https://github.com/salt-extensions/saltext-noderings>`_
+     - Salt extension for NodeRings, a marketplace for VPS providers: a Salt Cloud driver plus execution and state modules for virtual machines, DNS zones and records, firewall rulesets and SSH keys
+     - No release tag
+     - —
+     - No published documentation
    * - `saltext-openrc <https://github.com/salt-extensions/saltext-openrc>`_
      - Salt Extension for interacting with the OpenRC init system
      - `v0.2.1 <https://github.com/salt-extensions/saltext-openrc/tree/v0.2.1>`_
